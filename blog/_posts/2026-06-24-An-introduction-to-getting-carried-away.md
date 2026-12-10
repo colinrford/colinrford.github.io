@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "An introduction to getting carried away"
+title: "An introduction to <em>Getting carried away</em>"
 date: 2026-06-24
 use_mathjax: true
 ---
